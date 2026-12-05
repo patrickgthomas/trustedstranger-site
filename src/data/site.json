@@ -98,7 +98,7 @@
       "name": "Gide Roots",
       "short": "Roots",
       "url": "https://roots.gidehub.com/",
-      "store": "",
+      "store": "https://apps.apple.com/us/app/gide-roots/id6804875312",
       "tagline": "The family tree, kept private.",
       "summary": "Build and preserve the people, relationships, and generations that give your family story its structure.",
       "catalogGroup": "apps"
@@ -139,10 +139,10 @@
       "name": "Inspector Quill’s Sudoku",
       "short": "Sudoku",
       "url": "https://sudoku.gidehub.com/",
-      "store": "",
+      "store": "https://apps.apple.com/us/app/inspector-quills-sudoku/id6832328671",
       "icon": "/assets/images/logos/G-main-128.png",
       "tagline": "Solve Sudoku. Follow the clues.",
-      "summary": "Join Inspector Quill on a Sudoku adventure. Collect illustrated clues, solve cases, and recover stolen jewels. Coming soon for iPhone and iPad.",
+      "summary": "Join Inspector Quill on a Sudoku adventure. Collect illustrated clues, solve cases, and recover stolen jewels. Available for iPhone and iPad.",
       "catalogGroup": "games"
     },
     {
