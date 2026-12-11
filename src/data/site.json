@@ -156,6 +156,16 @@
       "summary": "Join Buckaroo for calm flying-saucer logic puzzles, painted landscapes, and a daily challenge.",
       "catalogGroup": "games",
       "catalogSummary": "Calm flying-saucer puzzles with Buckaroo, your cowboy guide."
+    },
+    {
+      "slug": "tip-tap-tappy",
+      "name": "Tip Tap Tappy",
+      "short": "Tip Tap Tappy",
+      "store": "https://apps.apple.com/us/app/tip-tap-tappy/id6843145157",
+      "icon": "/assets/images/logos/G-main-128.png",
+      "tagline": "Let the tip screen do the talking.",
+      "summary": "Hand someone a pretend tip or rating screen after a favor. No real payments.",
+      "catalogGroup": "games"
     }
   ],
   "books": [

@@ -101,7 +101,8 @@ function renderAppCards() {
     .map((app) => {
       const buttons = app.store
         ? `<a class="btn btn-gold btn-sm" href="${app.store}">Get the app</a>
-                <a class="btn btn-outline btn-sm" href="${app.url}">Learn more</a>`
+${app.url ? `
+                <a class="btn btn-outline btn-sm" href="${app.url}">Learn more</a>` : ''}`
         : `<a class="btn btn-gold btn-sm" href="${app.url}">Learn more</a>`;
       return `<article class="card app-card" data-app="${app.slug}">
             <div class="app-card-head">
@@ -259,7 +260,8 @@ function buildBookPages() {
 // The old /apps/<slug>/ URLs still exist in the wild, so keep them alive as
 // redirects to each app's own subdomain rather than letting them 404.
 function buildAppRedirects() {
-  for (const app of site.apps) {
+  const redirects = site.apps.filter((app) => app.url);
+  for (const app of redirects) {
     const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -278,7 +280,7 @@ function buildAppRedirects() {
     mkdirSync(dirname(dest), { recursive: true });
     writeFileSync(dest, html);
   }
-  return site.apps.length;
+  return redirects.length;
 }
 
 function build() {
